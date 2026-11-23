@@ -280,6 +280,19 @@ Filename: dnscrypt-proxy2_2.1.20-5_mips_siflower.ipk
 Size: 4810622
 SHA256sum: 953aabde8969f0d920179a000c818fbb1e693f0e6f03f2e8d8b26f906f18908b
 
+Package: dnscrypt-proxy2
+Version: 2.1.21-1
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14633998
+Filename: dnscrypt-proxy2_2.1.21-1_mips_siflower.ipk
+Size: 4824417
+SHA256sum: a362f664b9762387aefb4f6edad2b889c3ed6e04b89116a505bcef4789301a33
+
 Package: dnsmasq-full
 Version: 2.93-1
 Depends: libc, kmod-ipt-ipset
