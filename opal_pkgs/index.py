@@ -5,7 +5,9 @@ import hashlib
 import html
 import io
 import re
+import subprocess
 import tarfile
+from datetime import UTC, datetime
 from pathlib import Path
 from urllib.parse import quote
 
@@ -125,7 +127,8 @@ def _version(row, latest_desc):
         f'<p class="file"><a href="{_esc(quote(row["filename"]))}">'
         f"{_esc(row['filename'])}</a> "
         f"<span>{_esc(fields['Version'])} · {_esc(fields['Architecture'])} · "
-        f"{_esc(human_size(row['size']))}</span></p>"
+        f"{_esc(human_size(row['size']))} · "
+        f'<time datetime="{_esc(row["built"])}">{_esc(row["built"])}</time></span></p>'
         f"{extra}"
         f"<details><summary>{summary}</summary>{meta}"
         f'<p class="sha">SHA256 <code>{_esc(row["sha256"])}</code></p></details>'
@@ -150,7 +153,9 @@ def _package(name, versions):
     body = _version(versions[0], latest) + _older(
         [_version(row, latest) for row in versions[1:]]
     )
-    return f"<article><h2>{_esc(name)}</h2>{desc}<ol>{body}</ol></article>"
+    day = _esc(max(row["built"] for row in versions))
+    updated = f'<time datetime="{day}">updated {day}</time>'
+    return f"<article><h2>{_esc(name)} {updated}</h2>{desc}<ol>{body}</ol></article>"
 
 
 def _counts(packages, ipks):
@@ -225,7 +230,8 @@ PAGE_HEAD = """<!DOCTYPE html>
   }
   #count { margin: 0.75rem 0 0; font-size: 0.9rem; }
   article { margin: 1rem 0; }
-  h2 { margin: 0; padding: 0.9rem 1rem 0; font-size: 1.15rem; }
+  h2 { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0; padding: 0.9rem 1rem 0; font-size: 1.15rem; }
+  h2 time { margin-left: auto; color: var(--muted); font-size: 0.85rem; font-weight: 400; }
   article > .desc { margin: 0.15rem 0 0; padding: 0 1rem; }
   ol { margin: 0.75rem 0 0; padding: 0; list-style: none; }
   li { padding: 0.7rem 1rem; border-top: 1px solid var(--line); }
@@ -336,12 +342,24 @@ def browse(rows):
     return PAGE_HEAD.replace("<!--count-->", _esc(label)) + "".join(body) + PAGE_TAIL
 
 
+def built(ipk):
+    # the feed only adds files, so its one commit is the publish. none yet means this run.
+    day = subprocess.run(
+        ["git", "log", "-1", "--format=%cs", "--", ipk.name],
+        check=False,
+        cwd=ipk.parent,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+    return day or datetime.now(UTC).date().isoformat()
+
+
 def write_index(feed):
     feed = Path(feed)
     ipks = sorted(feed.glob("*.ipk"))
     if not ipks:
         raise SystemExit(f"no ipks in {feed}")
-    rows = [record(p) for p in ipks]
+    rows = [record(p) | {"built": built(p)} for p in ipks]
     text = "\n".join(format_row(row) for row in rows)
     (feed / "Packages").write_text(text)
     (feed / "Packages.gz").write_bytes(gzip.compress(text.encode(), mtime=0))

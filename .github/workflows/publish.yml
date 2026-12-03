@@ -31,6 +31,8 @@ jobs:
         with:
           ref: feed
           path: feed
+          # index.py dates each ipk from the commit that added it
+          fetch-depth: 0
           persist-credentials: true
       # The feed is append-only: a published filename is never replaced or removed.
       - name: Publish new ipks
