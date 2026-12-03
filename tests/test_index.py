@@ -1,7 +1,10 @@
 import gzip
 import hashlib
 import io
+import os
+import subprocess
 import tarfile
+from datetime import UTC, datetime
 
 import pytest
 
@@ -140,7 +143,7 @@ def test_write_index_writes_a_package_browser(tmp_path):
     index.write_index(feed)
     page = (feed / "index.html").read_text()
     assert "2 packages, 3 ipks" in page
-    assert page.index("<h2>aaa</h2>") < page.index("<h2>demo</h2>")
+    assert page.index("<h2>aaa ") < page.index("<h2>demo ")
     assert page.index("1.10-1") < page.index("1.9-1")
     assert "<b>" not in page
     assert "&lt;b&gt;bold&lt;/b&gt; &quot;tool&quot;" in page
@@ -186,3 +189,24 @@ def test_tar_member_directories_are_skipped():
         tf.addfile(file_info, io.BytesIO(payload))
     found = dict(index.members(buf.getvalue()))
     assert found == {"file": b"hi"}
+
+
+def test_write_index_shows_the_day_each_ipk_was_published(tmp_path):
+    feed = tmp_path / "feed"
+    feed.mkdir()
+    (feed / "old.ipk").write_bytes(ipk_bytes())
+    env = os.environ | {
+        "GIT_CONFIG_GLOBAL": os.devnull,
+        "GIT_COMMITTER_DATE": "2026-11-05T12:00:00Z",
+    }
+    for cmd in ("init -q", "add old.ipk", "commit -qm old"):
+        args = ["git", "-c", "user.name=t", "-c", "user.email=t@example.com"]
+        args += ["-c", "commit.gpgsign=false", *cmd.split()]
+        subprocess.run(args, cwd=feed, env=env, check=True)
+    (feed / "new.ipk").write_bytes(ipk_bytes())
+    index.write_index(feed)
+    page = (feed / "index.html").read_text()
+    today = datetime.now(UTC).date().isoformat()
+    assert '<time datetime="2026-11-05">2026-11-05</time>' in page
+    assert f'<time datetime="{today}">{today}</time>' in page
+    assert f'<h2>demo <time datetime="{today}">updated {today}</time></h2>' in page
