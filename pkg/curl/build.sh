@@ -28,6 +28,6 @@ if [ ! -x src/curl ]; then
     --disable-rtsp --disable-smtp --disable-telnet --disable-tftp --disable-websockets \
     --enable-ipv6 --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt --with-ca-path=/etc/ssl/certs &&
   # configure only warns when --with-zlib finds nothing.
-  grep -q '^#define HAVE_LIBZ 1' lib/curl_config.h &&
+  grep -q '^#define CURL_HAVE_ZLIB 1' lib/curl_config.h &&
   make -j"$JOBS"
 fi
