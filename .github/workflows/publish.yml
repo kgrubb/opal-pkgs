@@ -31,23 +31,28 @@ jobs:
         with:
           ref: feed
           path: feed
-          # index.py dates each ipk from the commit that added it
+          # index.py backfills feed/published from the commits that added each ipk
           fetch-depth: 0
           persist-credentials: true
-      # The feed is append-only: a published filename is never replaced or removed.
+      # A published filename is never replaced. prune removes it once it ages out.
+      # The branch is one parentless commit, so a pruned ipk leaves the repo too.
       - name: Publish new ipks
         run: |
           # No match must not leave the pattern as a literal path. An empty out still reaches the fail step.
           shopt -s nullglob
           for f in fetched/out/*.ipk; do [ -e "feed/${f##*/}" ] || cp "$f" feed/; done
+          python3 -m opal_pkgs.cli prune feed
           python3 -m opal_pkgs.cli index feed
           cd feed
           git add -A
           git diff --cached --quiet && exit 0
+          pruned=$(git diff --cached --name-only --diff-filter=D -- '*.ipk' | xargs)
           # Quote [bot]: nullglob above would otherwise drop the whole -c argument.
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m "chore: publish $(git diff --cached --name-only -- '*.ipk' | xargs)"
-          git push
+          commit=$(git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit-tree "$(git write-tree)" \
+            -m "chore: publish $(git diff --cached --name-only --diff-filter=A -- '*.ipk' | xargs)" \
+            -m "${pruned:+prune $pruned}")
+          git push --force-with-lease="feed:$(git rev-parse HEAD)" origin "$commit:refs/heads/feed"
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: feed

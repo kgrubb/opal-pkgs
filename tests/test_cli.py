@@ -19,6 +19,7 @@ def routed(monkeypatch):
     monkeypatch.setattr(pack, "main", lambda: seen.append(("pack", None)))
     monkeypatch.setattr(update, "main", lambda: seen.append(("update", None)))
     monkeypatch.setattr(index, "write_index", lambda feed: seen.append(("index", feed)))
+    monkeypatch.setattr(index, "prune", lambda feed: seen.append(("prune", feed)))
     return seen
 
 
@@ -32,6 +33,7 @@ def routed(monkeypatch):
         (["pack"], ("pack", None)),
         (["update"], ("update", None)),
         (["index", "feed"], ("index", "feed")),
+        (["prune", "feed"], ("prune", "feed")),
     ],
 )
 def test_cli_routes_each_command(routed, argv, called):
