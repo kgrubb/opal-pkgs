@@ -278,7 +278,7 @@ PAGE_HEAD = """<!DOCTYPE html>
 <body>
 <header>
 <h1>opal-pkgs</h1>
-<p>Newer upstream releases of the userspace on a GL.iNet Opal (GL-SFT1200) running firmware 4.8.3.</p>
+<p>Newer upstream releases of the userspace on a GL.iNet Opal (GL-SFT1200).</p>
 <p>Add this line to <code>/etc/opkg/customfeeds.conf</code>:</p>
 <pre><code>src/gz opal https://kgrubb.github.io/opal-pkgs</code></pre>
 </header>

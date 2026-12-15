@@ -1,6 +1,6 @@
 # opal-pkgs
 
-Newer upstream releases of the userspace on a GL.iNet Opal (GL-SFT1200) running firmware 4.8.3. Each package replaces the stock package of the same name.
+Newer upstream releases of the userspace on a GL.iNet Opal (GL-SFT1200). Each package replaces the stock package of the same name.
 
 ## Usage
 
