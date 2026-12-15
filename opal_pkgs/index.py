@@ -173,7 +173,11 @@ PAGE_HEAD = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>opal-pkgs</title>
+<title>opal-pkgs: newer packages for the GL.iNet Opal</title>
+<meta name="description" content="An opkg feed of newer upstream userspace packages for the GL.iNet Opal (GL-SFT1200) router.">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1814" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230f6b45'/%3E%3Ccircle cx='12' cy='12' r='5' fill='none' stroke='%23fffcf7' stroke-width='2.5'/%3E%3C/svg%3E">
 <style>
   :root {
     color-scheme: light dark;
@@ -211,6 +215,8 @@ PAGE_HEAD = """<!DOCTYPE html>
   pre, input, article { border: 1px solid var(--line); border-radius: 10px; }
   pre, input, article { background: var(--card); }
   pre { margin: 1rem 0; padding: 0.75rem 1rem; overflow: auto; background: var(--chip); }
+  /* one tap or click selects the whole feed line for copying */
+  pre code { user-select: all; }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   label {
     display: block;
@@ -222,10 +228,12 @@ PAGE_HEAD = """<!DOCTYPE html>
     background: var(--bg);
     color: var(--muted);
     font-size: 0.85rem;
+    font-weight: 500;
   }
   input {
     display: block;
     width: 100%;
+    min-height: 3rem;
     margin-top: 0.35rem;
     padding: 0.65rem 0.75rem;
     color: inherit;
@@ -261,7 +269,9 @@ PAGE_HEAD = """<!DOCTYPE html>
     text-underline-offset: 0.25em;
   }
   summary { cursor: pointer; font-size: 0.85rem; }
-  .sha code { font-size: 0.78rem; overflow-wrap: anywhere; }
+  summary:hover { color: var(--fg); }
+  .file a:hover { text-decoration-thickness: 2px; }
+  .sha code { font-size: 0.8125rem; overflow-wrap: anywhere; }
   a:focus-visible, input:focus-visible, summary:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
@@ -274,7 +284,9 @@ PAGE_HEAD = """<!DOCTYPE html>
     pre { white-space: pre-wrap; overflow-wrap: anywhere; }
     .file { flex-direction: column; align-items: flex-start; gap: 0.15rem; }
     .file span { margin-left: 0; }
-    summary { padding: 0.55rem 0; }
+    /* 44px tap targets on touch screens */
+    .file a { padding: 0.7rem 0; }
+    summary { padding: 0.75rem 0; }
   }
 </style>
 </head>

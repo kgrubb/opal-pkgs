@@ -159,6 +159,7 @@ def test_write_index_writes_a_package_browser(tmp_path):
     assert ">checksum</summary>" in page
     assert ">depends and checksum</summary>" in page
     assert 'id="q"' in page
+    assert '<meta name="description"' in page
     assert "src/gz opal https://kgrubb.github.io/opal-pkgs" in page
     assert "location.href" not in page
 
