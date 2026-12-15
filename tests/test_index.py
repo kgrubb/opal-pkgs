@@ -210,3 +210,56 @@ def test_write_index_shows_the_day_each_ipk_was_published(tmp_path):
     assert '<time datetime="2026-11-05">2026-11-05</time>' in page
     assert f'<time datetime="{today}">{today}</time>' in page
     assert f'<h2>demo <time datetime="{today}">updated {today}</time></h2>' in page
+
+
+def write_ipk(feed, name):
+    package, version = name.removesuffix(".ipk").split("_")
+    control = f"Package: {package}\nVersion: {version}\nArchitecture: all\n"
+    (feed / name).write_bytes(
+        pack.ipk(
+            [
+                ("debian-binary", b"2.0\n"),
+                ("control.tar.gz", pack.tgz([("control", control.encode(), 0o644)])),
+            ]
+        )
+    )
+
+
+def test_prune_drops_old_ipks_but_keeps_each_latest_publish(tmp_path):
+    days = {
+        "demo_1.10.ipk": "2020-01-01",
+        # the pin moved back to 1.9 after 1.10 shipped
+        "demo_1.9.ipk": "2021-01-01",
+        "other_1.0.ipk": "2020-01-01",
+        "other_0.9.ipk": "2020-01-01",
+        "recent_1.0.ipk": datetime.now(UTC).date().isoformat(),
+        "recent_0.9.ipk": "2020-01-01",
+    }
+    for name in [*days, "new_1.0.ipk"]:
+        write_ipk(tmp_path, name)
+    (tmp_path / index.DATES).write_text("".join(f"{n}\t{d}\n" for n, d in days.items()))
+    index.prune(tmp_path)
+    assert sorted(p.name for p in tmp_path.glob("*.ipk")) == [
+        "demo_1.9.ipk",
+        "new_1.0.ipk",
+        "other_0.9.ipk",
+        "other_1.0.ipk",
+        "recent_1.0.ipk",
+    ]
+
+
+def test_write_index_keeps_publish_dates_in_the_feed(tmp_path):
+    write_ipk(tmp_path, "demo_1.0.ipk")
+    write_ipk(tmp_path, "demo_1.1.ipk")
+    (tmp_path / index.DATES).write_text(
+        "demo_1.0.ipk\t2026-11-05\ngone_1.0.ipk\t2026-11-01\n"
+    )
+    index.write_index(tmp_path)
+    today = datetime.now(UTC).date().isoformat()
+    assert (tmp_path / index.DATES).read_text() == (
+        f"demo_1.0.ipk\t2026-11-05\ndemo_1.1.ipk\t{today}\n"
+    )
+    assert (
+        '<time datetime="2026-11-05">2026-11-05</time>'
+        in (tmp_path / "index.html").read_text()
+    )

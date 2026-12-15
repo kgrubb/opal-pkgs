@@ -7,11 +7,14 @@ import io
 import re
 import subprocess
 import tarfile
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
 
 ARCHES = {"all", "mips_siflower"}
+KEEP_DAYS = 365
+# Publish day per ipk. The feed branch is one commit, so git history has no dates.
+DATES = "published"
 
 
 def members(raw):
@@ -343,7 +346,7 @@ def browse(rows):
 
 
 def built(ipk):
-    # the feed only adds files, so its one commit is the publish. none yet means this run.
+    # backfill for a feed published before DATES existed. none yet means this run.
     day = subprocess.run(
         ["git", "log", "-1", "--format=%cs", "--", ipk.name],
         check=False,
@@ -354,12 +357,38 @@ def built(ipk):
     return day or datetime.now(UTC).date().isoformat()
 
 
+def published(feed):
+    path = feed / DATES
+    days = {}
+    if path.exists():
+        days = dict(line.split("\t") for line in path.read_text().splitlines())
+    return {p.name: days.get(p.name) or built(p) for p in sorted(feed.glob("*.ipk"))}
+
+
+def prune(feed, days=KEEP_DAYS):
+    """Delete ipks published more than `days` ago, except each package's latest publish."""
+    feed = Path(feed)
+    rows = [
+        (feed / name, record(feed / name)["fields"]["Package"], day)
+        for name, day in published(feed).items()
+    ]
+    # the latest publish is what the pin builds now, even after a pin moves back.
+    latest = {}
+    for _, package, day in rows:
+        latest[package] = max(day, latest.get(package, day))
+    cutoff = (datetime.now(UTC).date() - timedelta(days=days)).isoformat()
+    for path, package, day in rows:
+        if day < cutoff and day != latest[package]:
+            path.unlink()
+
+
 def write_index(feed):
     feed = Path(feed)
-    ipks = sorted(feed.glob("*.ipk"))
-    if not ipks:
+    days = published(feed)
+    if not days:
         raise SystemExit(f"no ipks in {feed}")
-    rows = [record(p) | {"built": built(p)} for p in ipks]
+    rows = [record(feed / name) | {"built": day} for name, day in days.items()]
+    (feed / DATES).write_text("".join(f"{n}\t{d}\n" for n, d in days.items()))
     text = "\n".join(format_row(row) for row in rows)
     (feed / "Packages").write_text(text)
     (feed / "Packages.gz").write_bytes(gzip.compress(text.encode(), mtime=0))

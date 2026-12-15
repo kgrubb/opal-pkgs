@@ -18,6 +18,10 @@ def main(argv=None):
         "index", help="write Packages, Packages.gz, and index.html"
     )
     index_cmd.add_argument("feed")
+    prune_cmd = commands.add_parser(
+        "prune", help="delete old ipks, keeping each package's newest"
+    )
+    prune_cmd.add_argument("feed")
 
     args = parser.parse_args(argv)
     if args.command == "build":
@@ -42,6 +46,10 @@ def main(argv=None):
         from . import update
 
         update.main()
+    elif args.command == "prune":
+        from . import index
+
+        index.prune(args.feed)
     else:
         from . import index
 
