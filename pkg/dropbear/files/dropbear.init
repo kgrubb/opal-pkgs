@@ -128,6 +128,8 @@ boot()
 start_service()
 {
 	[ -s /etc/dropbear/dropbear_rsa_host_key ] || keygen
+	# Upstream reads ~/.ssh, LuCI and ssh-copy-id write /etc/dropbear. A link skips the /etc perm walk.
+	[ -e /root/.ssh/authorized_keys ] || { mkdir -p -m 700 /root/.ssh && ln -sf /etc/dropbear/authorized_keys /root/.ssh/authorized_keys; }
 
 	. /lib/functions.sh
 	. /lib/functions/network.sh
