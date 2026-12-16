@@ -12,7 +12,7 @@ libnetfilter_conntrack	1.1.1	-	769d3eaf57fa4fbdb05dd12873b6cb9a5be7844d8937e222b
 libubox	c83a84afbef2b24f960ddeda0b5e2ab01fba6981	-	2f9a25f141183e61508b73d3a35e381f54ea45b4d3742bb2f5541c2743f38d26	https://github.com/openwrt/libubox/archive/{v}.tar.gz
 ubus	221ce7e7ff1bd1a0c9995fa9d32f58e865f7207f	-	d9947c63ce492a4b40e82c2cae43484709e6ba5969be9cc2905856148c65da3e	https://github.com/openwrt/ubus/archive/{v}.tar.gz
 net-snmp-wifi-mib	d107cdb7481d5706956ac78134f8be3db462628e	-	0606d041686320fe20f310dcb2e8de7c941f3242c5907d9db74291250316f6a4	https://raw.githubusercontent.com/openwrt/packages/{v}/net/net-snmp/patches/750-ieee802dot11.patch
-dropbear	2026.95	1	931b8ed5e8f5493951af656bf0e52164e7cc49a073f8942fabb580472680ad36	https://matt.ucc.asn.au/dropbear/releases/dropbear-{v}.tar.bz2
+dropbear	2026.95	2	931b8ed5e8f5493951af656bf0e52164e7cc49a073f8942fabb580472680ad36	https://matt.ucc.asn.au/dropbear/releases/dropbear-{v}.tar.bz2
 ethtool	7.2	4	44256ddf4631ed08d816b7b8725f4b2e0f05e96b8c7ca64ee5c81449da2b6507	https://www.kernel.org/pub/software/network/ethtool/ethtool-{v}.tar.xz
 i2c-tools	4.4	4	8b15f0a880ab87280c40cfd7235cfff28134bf14d5646c07518b1ff6642a2473	https://www.kernel.org/pub/software/utils/i2c-tools/i2c-tools-{v}.tar.xz
 sudo	1.9.17p2	4	4a38a1ab3adb1199257edc2a7c4a2bd714665eb605b04368843b06dada2cfcfb	https://www.sudo.ws/dist/sudo-{v}.tar.gz
