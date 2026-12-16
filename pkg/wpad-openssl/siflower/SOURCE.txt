@@ -1,0 +1,3 @@
+# Siflower/1806_SDK release2.0.0, openwrt-18.06/package/network/services/hostapd
+# Pinned commit: 4df8586ba9f8f521e0d60118f56afdd6d4be31b2 (same hostapd snapshot and release as GL's wpad-openssl)
+# patches/, src/, and files/{hostapd,wpa_supplicant}-full.config, files/multicall.c unchanged.
