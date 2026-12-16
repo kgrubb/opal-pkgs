@@ -38,3 +38,5 @@ lz4	1.11.0	-	247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26	ht
 libcap-ng	0.9.6	-	399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a539	https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v{v}.tar.gz
 openvpn-openssl	2.7.10	1	0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63	https://build.openvpn.net/downloads/releases/openvpn-{v}.tar.gz
 tailscale	1.106.6	2	cf9175a76c7167d0bd11d95b084cd896925ed04c48536df7031004345362e18d	https://github.com/tailscale/tailscale/archive/refs/tags/v{v}.tar.gz
+busybox	1.38.0	1	34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2	https://busybox.net/downloads/busybox-{v}.tar.bz2
+busybox-config	7685ee42dcb3bd7e2da5674ce544f28b6f835b1c	-	f65b3099d536bdcd1687c1a0a6d4798af3b2aa581fee8bda4f900c9058e57d9d	https://raw.githubusercontent.com/openwrt/openwrt/{v}/package/utils/busybox/Config-defaults.in

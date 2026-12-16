@@ -1,0 +1,2 @@
+# OpenWrt main busybox patches: 010-017 security backports, 210/220 add the lock and netmsg applets.
+# Pinned commit: 7685ee42dcb3bd7e2da5674ce544f28b6f835b1c (package/utils/busybox/patches)
