@@ -41,3 +41,4 @@ libcap-ng	0.9.6	-	399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a5
 openvpn-openssl	2.7.10	1	0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63	https://build.openvpn.net/downloads/releases/openvpn-{v}.tar.gz
 tailscale	1.106.6	3	cf9175a76c7167d0bd11d95b084cd896925ed04c48536df7031004345362e18d	https://github.com/tailscale/tailscale/archive/refs/tags/v{v}.tar.gz
 wpad-openssl	2019-08-08	1	9d9f1c60afa5324ee17219bd3ec61c1a6fa4043b4187da9bb44e59025d3ed31d	https://sources.openwrt.org/hostapd-{v}-ca8c2bd2.tar.xz
+jansson	2.15.1	1	0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2f	https://github.com/akheron/jansson/releases/download/v{v}/jansson-{v}.tar.gz
