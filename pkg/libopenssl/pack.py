@@ -20,7 +20,7 @@ LATEST = (
 FREEXIAN = (
     "https://deb.freexian.com/extended-lts/pool/main/o/openssl/",
     r"openssl_1\.1\.1w-0(?:\+|%2B)deb11u(\d+)\.debian\.tar\.xz",
-    8,
+    9,
 )
 
 ABI = Path(__file__).resolve().parent / "abi"
