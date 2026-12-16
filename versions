@@ -11,6 +11,8 @@ libnfnetlink	1.0.2	-	b064c7c3d426efb4786e60a8e6859b82ee2f2c5e49ffeea640cfe4fe33c
 libnetfilter_conntrack	1.1.1	-	769d3eaf57fa4fbdb05dd12873b6cb9a5be7844d8937e222b647381d44284820	https://www.netfilter.org/pub/libnetfilter_conntrack/libnetfilter_conntrack-{v}.tar.xz
 libubox	c83a84afbef2b24f960ddeda0b5e2ab01fba6981	-	2f9a25f141183e61508b73d3a35e381f54ea45b4d3742bb2f5541c2743f38d26	https://github.com/openwrt/libubox/archive/{v}.tar.gz
 ubus	221ce7e7ff1bd1a0c9995fa9d32f58e865f7207f	-	d9947c63ce492a4b40e82c2cae43484709e6ba5969be9cc2905856148c65da3e	https://github.com/openwrt/ubus/archive/{v}.tar.gz
+uci	4c8b4d6efc8302b508d261573351fffb75bd98c2	-	a2bf060954c266ef5e70a2410253557312a842fabfe71885ed76752c4a1bd130	https://github.com/openwrt/uci/archive/{v}.tar.gz
+libnl-tiny	5b350e42d1fdf62908bfc099dd942ea8e21c64a5	-	7dcf7019682869b8bb69d4a9ec85ce3d1ff49d985a20239a74e3ca52d3cd5a0b	https://github.com/openwrt/libnl-tiny/archive/{v}.tar.gz
 net-snmp-wifi-mib	d107cdb7481d5706956ac78134f8be3db462628e	-	0606d041686320fe20f310dcb2e8de7c941f3242c5907d9db74291250316f6a4	https://raw.githubusercontent.com/openwrt/packages/{v}/net/net-snmp/patches/750-ieee802dot11.patch
 dropbear	2026.95	2	931b8ed5e8f5493951af656bf0e52164e7cc49a073f8942fabb580472680ad36	https://matt.ucc.asn.au/dropbear/releases/dropbear-{v}.tar.bz2
 ethtool	7.2	4	44256ddf4631ed08d816b7b8725f4b2e0f05e96b8c7ca64ee5c81449da2b6507	https://www.kernel.org/pub/software/network/ethtool/ethtool-{v}.tar.xz
@@ -38,3 +40,4 @@ lz4	1.11.0	-	247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26	ht
 libcap-ng	0.9.6	-	399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a539	https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v{v}.tar.gz
 openvpn-openssl	2.7.10	1	0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63	https://build.openvpn.net/downloads/releases/openvpn-{v}.tar.gz
 tailscale	1.106.6	2	cf9175a76c7167d0bd11d95b084cd896925ed04c48536df7031004345362e18d	https://github.com/tailscale/tailscale/archive/refs/tags/v{v}.tar.gz
+wpad-openssl	2019-08-08	1	9d9f1c60afa5324ee17219bd3ec61c1a6fa4043b4187da9bb44e59025d3ed31d	https://sources.openwrt.org/hostapd-{v}-ca8c2bd2.tar.xz

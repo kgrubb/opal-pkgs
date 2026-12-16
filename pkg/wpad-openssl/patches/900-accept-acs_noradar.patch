@@ -1,0 +1,13 @@
+GL's hostapd.sh always writes acs_noradar=. Without this, config load fails.
+
+--- a/hostapd/config_file.c
++++ b/hostapd/config_file.c
+@@ -3239,6 +3239,8 @@
+ 			return 1;
+ 		}
+ 		conf->acs_num_scans = val;
++	} else if (os_strcmp(buf, "acs_noradar") == 0) {
++		/* GL writes this always. Siflower's ACS already skips radar channels. */
+ 	} else if (os_strcmp(buf, "acs_chan_bias") == 0) {
+ 		if (hostapd_config_parse_acs_chan_bias(conf, pos)) {
+ 			wpa_printf(MSG_ERROR, "Line %d: invalid acs_chan_bias",

@@ -1,0 +1,3 @@
+# OpenWrt openwrt-19.07 hostapd security fixes Siflower lacks (060, 081-084, 801).
+# Pinned commit: e7596ce0b08595083a32870cc019de9bb514aaec
+# 900 is ours: accept the acs_noradar key GL's hostapd.sh always writes.
