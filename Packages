@@ -1,0 +1,1306 @@
+Package: ca-bundle
+Version: 20261020-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 400232
+Description: Mozilla CA bundle from 2026-10-20 for GL-SFT1200
+Filename: ca-bundle_20261020-1_all.ipk
+Size: 231174
+SHA256sum: a666d087dc79acc81e135e5d8512068c2d2d0c065861de33c201c04a7e827bc1
+
+Package: ca-bundle
+Version: 20261020-2
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA bundle for the GL-SFT1200
+Architecture: all
+Installed-Size: 400232
+Filename: ca-bundle_20261020-2_all.ipk
+Size: 231324
+SHA256sum: 22e9b1736e94506cb95f23f3c62c522805d684dd1ced88ff8980d61963e56c59
+
+Package: ca-bundle
+Version: 20261020-3
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA bundle for the GL-SFT1200
+Architecture: all
+Installed-Size: 400232
+Filename: ca-bundle_20261020-3_all.ipk
+Size: 231706
+SHA256sum: 16801b940a967973b4012a6abc5281cc6a3aeba0c1c2c81beb4690a8815929ca
+
+Package: ca-bundle
+Version: 20261020-4
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificate bundle (PEM)
+Architecture: all
+Installed-Size: 400232
+Filename: ca-bundle_20261020-4_all.ipk
+Size: 231699
+SHA256sum: 43cf08ffd3cc604c722c3cac29b3d86710544c94c07fd75ded0272a9d90e3321
+
+Package: ca-bundle
+Version: 20261105-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificate bundle (PEM)
+Architecture: all
+Installed-Size: 400232
+Filename: ca-bundle_20261105-1_all.ipk
+Size: 231705
+SHA256sum: 5d94c48c33dd2db48b5bc59224797922e1144017c0fa46969a71bc710c266946
+
+Package: ca-bundle
+Version: 20261203-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificate bundle (PEM)
+Architecture: all
+Installed-Size: 378950
+Filename: ca-bundle_20261203-1_all.ipk
+Size: 218708
+SHA256sum: cfb924cf6f7be5772e9fb4ccf658af5c889b6418ff025e6c1da568c6d5bb76c8
+
+Package: ca-certificates
+Version: 20261020-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 178255
+Description: Mozilla CA certificates from 2026-10-20 for GL-SFT1200
+Filename: ca-certificates_20261020-1_all.ipk
+Size: 113214
+SHA256sum: cb506a418fb7be52c4cb1864f2b9d5b8026f2b90cdf6a9c4944a090928b73471
+
+Package: ca-certificates
+Version: 20261020-2
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificates for the GL-SFT1200
+Architecture: all
+Installed-Size: 178255
+Filename: ca-certificates_20261020-2_all.ipk
+Size: 113333
+SHA256sum: df7ce88cb0aef2c713d90eb2bfd123463ab90fdb6c7e11a3a3c181015785c162
+
+Package: ca-certificates
+Version: 20261020-3
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificates for the GL-SFT1200
+Architecture: all
+Installed-Size: 178255
+Filename: ca-certificates_20261020-3_all.ipk
+Size: 114151
+SHA256sum: 83849f0964225df6e0a5028e246cf5ed570d43e8d77f35a360f60c5bbaa74524
+
+Package: ca-certificates
+Version: 20261020-4
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificates as separate files
+Architecture: all
+Installed-Size: 178255
+Filename: ca-certificates_20261020-4_all.ipk
+Size: 114144
+SHA256sum: 399a68b3bf5a06c2bf00f13f2ed4fcfce92083fa04bb3bd219434d661048bc92
+
+Package: ca-certificates
+Version: 20261105-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificates as separate files
+Architecture: all
+Installed-Size: 178255
+Filename: ca-certificates_20261105-1_all.ipk
+Size: 114143
+SHA256sum: 485d6b4ca5f8ecd1ab388d774a9b549bdb3357c12562b110bdad9b887f8e24a2
+
+Package: ca-certificates
+Version: 20261203-1
+Depends: libc
+Provides: ca-certs
+License: MPL-2.0
+Section: base
+Description: Mozilla CA certificates as separate files
+Architecture: all
+Installed-Size: 168336
+Filename: ca-certificates_20261203-1_all.ipk
+Size: 107677
+SHA256sum: 451c1b0e04894a7ebd8e144325cca2bc91f97c877cec90f53c88d47e65e12d5d
+
+Package: chrony
+Version: 4.9-1
+Depends: libc
+Require-User: chrony=323:chrony=323
+License: GPL-2.0
+Section: net
+Description: Static chrony for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 706344
+Filename: chrony_4.9-1_mips_siflower.ipk
+Size: 299511
+SHA256sum: c338519b9171ff3683089e6b6d49dd0cc81e3f6143802f8488fd757bdd0453a8
+
+Package: chrony
+Version: 4.9-2
+Depends: libc
+Require-User: chrony=323:chrony=323
+License: GPL-2.0
+Section: net
+Description: Static chrony for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 706344
+Filename: chrony_4.9-2_mips_siflower.ipk
+Size: 300339
+SHA256sum: e5424d51b02f6abc1043760a8ff12c72616d117e886e4295c3ffd946c2bdbe58
+
+Package: chrony
+Version: 4.9-3
+Depends: libc
+Require-User: chrony=323:chrony=323
+License: GPL-2.0
+Section: net
+Description: NTP client and server
+Architecture: mips_siflower
+Installed-Size: 706344
+Filename: chrony_4.9-3_mips_siflower.ipk
+Size: 300331
+SHA256sum: a163575998ea78fa615c5f44a5c92704c235b9d06d6af75ac0991c856c71a878
+
+Package: coreutils-timeout
+Version: 9.12-1
+Depends: libc, coreutils
+Alternatives: 300:/usr/bin/timeout:/usr/bin/gnu-timeout
+License: GPL-3.0-or-later
+Section: utils
+Description: Full version of standard GNU timeout utility
+Architecture: mips_siflower
+Installed-Size: 171420
+Filename: coreutils-timeout_9.12-1_mips_siflower.ipk
+Size: 65601
+SHA256sum: 6b2933f1d0506fd87873eb2483aeb79730874fb4db4e62c355ddffd7eccc9b35
+
+Package: coreutils
+Version: 9.12-1
+Depends: libc
+License: GPL-3.0-or-later
+Section: utils
+Description: Full versions of standard GNU utilities
+Architecture: mips_siflower
+Installed-Size: 0
+Filename: coreutils_9.12-1_mips_siflower.ipk
+Size: 661
+SHA256sum: 88cf655a2996a668449999ce59d78c2c0e3221eb50c3428c708c09db0e483860
+
+Package: curl
+Version: 8.23.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Description: Static curl with mbedTLS for the GL-SFT1200. The system libcurl stays for GL programs.
+Architecture: mips_siflower
+Installed-Size: 1782844
+Filename: curl_8.23.0-1_mips_siflower.ipk
+Size: 741427
+SHA256sum: 2843374ebe21d922dc319a489037c3165e34033c39334b50aa11ce2fb3b9f73d
+
+Package: curl
+Version: 8.23.0-2
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Description: Static curl with mbedTLS for the GL-SFT1200. The system libcurl stays for GL programs.
+Architecture: mips_siflower
+Installed-Size: 1782844
+Filename: curl_8.23.0-2_mips_siflower.ipk
+Size: 743625
+SHA256sum: 83f10fb78c747b8b65b7f67b17c64810ab91c030f5391982b73dcba1ec384345
+
+Package: curl
+Version: 8.23.0-3
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Description: command line tool for transferring data with URL syntax (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1782844
+Filename: curl_8.23.0-3_mips_siflower.ipk
+Size: 743612
+SHA256sum: 09ac40e64b4de8974c419713eaf4e06fbcdc95dc4fa3d76b7f6288f50c9b72e7
+
+Package: curl
+Version: 8.23.0-4
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Description: command line tool for transferring data with URL syntax (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1814972
+Filename: curl_8.23.0-4_mips_siflower.ipk
+Size: 761492
+SHA256sum: a52ccc0f5147473b31e4a762db8c20712c4f0064aec060b34c6dfb29a27e1fff
+
+Package: curl
+Version: 8.24.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Description: command line tool for transferring data with URL syntax (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1828476
+Filename: curl_8.24.0-1_mips_siflower.ipk
+Size: 766393
+SHA256sum: 3e6796cf03a93ecb17d7ac19cb87668b73647438aaec39abcc9f39f4f7b3e963
+
+Package: dnscrypt-proxy2
+Version: 2.1.20-1
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Architecture: mips_siflower
+Installed-Size: 14631047
+Description: dnscrypt-proxy 2.1.20 for GL-SFT1200 firmware 4.8.3
+Filename: dnscrypt-proxy2_2.1.20-1_mips_siflower.ipk
+Size: 4780800
+SHA256sum: e52c1393de1ec92a16d66769796820718bfea2292dba5c5199ad753f6a5b5a3d
+
+Package: dnscrypt-proxy2
+Version: 2.1.20-2
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: dnscrypt-proxy for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 14631047
+Filename: dnscrypt-proxy2_2.1.20-2_mips_siflower.ipk
+Size: 4775398
+SHA256sum: df24aa9f333f8e9d1fe16495b5b24c790393874093d6675c22f92d48c8dea6b7
+
+Package: dnscrypt-proxy2
+Version: 2.1.20-3
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: dnscrypt-proxy for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 14631047
+Filename: dnscrypt-proxy2_2.1.20-3_mips_siflower.ipk
+Size: 4810190
+SHA256sum: 57b9a4d04b7d73970eabd69b77b65fa8fb9787755a2f01602a5f00a6cb81475f
+
+Package: dnscrypt-proxy2
+Version: 2.1.20-4
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14631047
+Filename: dnscrypt-proxy2_2.1.20-4_mips_siflower.ipk
+Size: 4810175
+SHA256sum: 18302c65f6f5d9be9d5733d5c2bf79b127f401c1ac51a6bd18f957ae3b65bab7
+
+Package: dnscrypt-proxy2
+Version: 2.1.20-5
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14633547
+Filename: dnscrypt-proxy2_2.1.20-5_mips_siflower.ipk
+Size: 4810622
+SHA256sum: 953aabde8969f0d920179a000c818fbb1e693f0e6f03f2e8d8b26f906f18908b
+
+Package: dnscrypt-proxy2
+Version: 2.1.21-1
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14633998
+Filename: dnscrypt-proxy2_2.1.21-1_mips_siflower.ipk
+Size: 4824417
+SHA256sum: a362f664b9762387aefb4f6edad2b889c3ed6e04b89116a505bcef4789301a33
+
+Package: dnscrypt-proxy2
+Version: 2.1.21-2
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14583480
+Filename: dnscrypt-proxy2_2.1.21-2_mips_siflower.ipk
+Size: 4820145
+SHA256sum: 8cd2ecb3ed9fd5a421a44cde97f0240e5fd231437f6203cf3cf967936694594b
+
+Package: dnscrypt-proxy2
+Version: 2.1.21-3
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14582948
+Filename: dnscrypt-proxy2_2.1.21-3_mips_siflower.ipk
+Size: 4820105
+SHA256sum: f8d410b668834e3407ade801e47ba27bb90c7e78832bb0a6d1f3d118e7562ab7
+
+Package: dnscrypt-proxy2
+Version: 2.1.21-4
+Depends: libc, ca-bundle
+Conflicts: dnscrypt-proxy
+License: ISC
+Section: net
+Description: DNSCrypt proxy
+Architecture: mips_siflower
+Installed-Size: 14571270
+Filename: dnscrypt-proxy2_2.1.21-4_mips_siflower.ipk
+Size: 4818914
+SHA256sum: 42296bb9c5c0e061e1151a75e0ae326b7b5dd11992abc70b9e0e637bfcaa4a4d
+
+Package: dnsmasq-full
+Version: 2.93-1
+Depends: libc, kmod-ipt-ipset
+Provides: dnsmasq
+Require-User: dnsmasq=453:dnsmasq=453 dnsmasq_vpn=456:dnsmasq=453
+License: GPL-2.0
+Section: net
+Description: Static dnsmasq with DHCP, DNSSEC, ipset, conntrack and ubus for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1323324
+Filename: dnsmasq-full_2.93-1_mips_siflower.ipk
+Size: 620493
+SHA256sum: 5e4343589074ee0b91bdef76f83726af3117f8fc5ea20c659d8a63f52c1788d2
+
+Package: dnsmasq-full
+Version: 2.93-2
+Depends: libc, kmod-ipt-ipset
+Provides: dnsmasq
+Require-User: dnsmasq=453:dnsmasq=453 dnsmasq_vpn=456:dnsmasq=453
+License: GPL-2.0
+Section: net
+Description: Static dnsmasq with DHCP, DNSSEC, ipset, conntrack and ubus for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1323360
+Filename: dnsmasq-full_2.93-2_mips_siflower.ipk
+Size: 620505
+SHA256sum: 955486ca86d0d590e25280064be5caedda65cfe995e89c8c6f7e4cb102784d83
+
+Package: dnsmasq-full
+Version: 2.93-3
+Depends: libc, kmod-ipt-ipset
+Provides: dnsmasq
+Require-User: dnsmasq=453:dnsmasq=453 dnsmasq_vpn=456:dnsmasq=453
+License: GPL-2.0
+Section: net
+Description: Static dnsmasq with DHCP, DNSSEC, ipset, conntrack and ubus for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1323360
+Filename: dnsmasq-full_2.93-3_mips_siflower.ipk
+Size: 621617
+SHA256sum: de27c23d2a60bf1dba3d82414fde9c148fc726b80dbfe2add0fd0fb54e64955f
+
+Package: dnsmasq-full
+Version: 2.93-4
+Depends: libc, kmod-ipt-ipset
+Provides: dnsmasq
+Require-User: dnsmasq=453:dnsmasq=453 dnsmasq_vpn=456:dnsmasq=453
+License: GPL-2.0
+Section: net
+Description: DNS and DHCP server with DNSSEC, ipset, conntrack, and ubus
+Architecture: mips_siflower
+Installed-Size: 1323360
+Filename: dnsmasq-full_2.93-4_mips_siflower.ipk
+Size: 621601
+SHA256sum: bc0c0b17a09a6e8b6a0e90bcc6358dc364b8c85d0745cfbdf3dbe8ff681c0a62
+
+Package: dropbear
+Version: 2026.94-1
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+Source: package/network/services/dropbear
+License: MIT
+LicenseFiles: LICENSE libtomcrypt/LICENSE libtommath/LICENSE
+Section: net
+Architecture: mips_siflower
+Installed-Size: 1053696
+Description: A small SSH2 server/client designed for small memory environments.
+ Static Dropbear 2026.94 for GL-SFT1200 firmware 4.8.3.
+Filename: dropbear_2026.94-1_mips_siflower.ipk
+Size: 478292
+SHA256sum: 1b6f2e2b08c287a484bc3a4eeb1b1ac3abb6b4a1d83c5c452f9c9bda10b7e3a1
+
+Package: dropbear
+Version: 2026.94-2
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: Static Dropbear SSH server and client for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 559699
+Filename: dropbear_2026.94-2_mips_siflower.ipk
+Size: 248556
+SHA256sum: 678d23467197a3f2eea902791c7be79878c7664a2eda97b7ab883f645232cd03
+
+Package: dropbear
+Version: 2026.94-3
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: Static Dropbear SSH server and client for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 559699
+Filename: dropbear_2026.94-3_mips_siflower.ipk
+Size: 245043
+SHA256sum: 58b55820d433c858c34017eff7be92006889f8b5ea43d11c14024ced130ccae5
+
+Package: dropbear
+Version: 2026.94-4
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: Static Dropbear SSH server and client for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 559699
+Filename: dropbear_2026.94-4_mips_siflower.ipk
+Size: 246249
+SHA256sum: b64ca22aff9af7194cee7c6926429fa38b9c2add5d26891e96f1b4af53d9a4fb
+
+Package: dropbear
+Version: 2026.94-5
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: SSH server and client
+Architecture: mips_siflower
+Installed-Size: 559699
+Filename: dropbear_2026.94-5_mips_siflower.ipk
+Size: 246224
+SHA256sum: 7246dd59a2fda864ec6f2a2481cc0b66fc08e9eade5018d912fec79931dcde87
+
+Package: dropbear
+Version: 2026.95-1
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: SSH server and client
+Architecture: mips_siflower
+Installed-Size: 560115
+Filename: dropbear_2026.95-1_mips_siflower.ipk
+Size: 246386
+SHA256sum: 72d09907a80b9010126fc194ff90d370dd9ed7cec8377c7084e0bb14e50c9fcc
+
+Package: dropbear
+Version: 2026.95-2
+Depends: libc
+Alternatives: 100:/usr/bin/ssh:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear
+License: MIT
+Section: net
+Description: SSH server and client
+Architecture: mips_siflower
+Installed-Size: 560353
+Filename: dropbear_2026.95-2_mips_siflower.ipk
+Size: 246463
+SHA256sum: d7ee4e2f5d2bf9b47f654c40a15f91151ab6e6a98710fca481d17515c6d60a67
+
+Package: ethtool
+Version: 7.2-1
+Depends: libc
+License: GPL-2.0
+Section: net
+Architecture: mips_siflower
+Installed-Size: 732476
+Description: ioctl ethtool 7.2 for GL-SFT1200 firmware 4.8.3
+Filename: ethtool_7.2-1_mips_siflower.ipk
+Size: 225100
+SHA256sum: bf1d1f90c2861c863bec3d37ee40f615966eb8e56b7958a619c822955c5ac38d
+
+Package: ethtool
+Version: 7.2-2
+Depends: libc
+License: GPL-2.0
+Section: net
+Description: Static ethtool (ioctl interface) for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 732476
+Filename: ethtool_7.2-2_mips_siflower.ipk
+Size: 224266
+SHA256sum: 7e626e8c48e1a54e3a678350038a52246ccc8e31c79865804f5379b25bdd911d
+
+Package: ethtool
+Version: 7.2-3
+Depends: libc
+License: GPL-2.0
+Section: net
+Description: Static ethtool (ioctl interface) for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 732476
+Filename: ethtool_7.2-3_mips_siflower.ipk
+Size: 225768
+SHA256sum: c762318621dbcded1187b8e64adf85281647547a911be7c4314e1e6aafd8880d
+
+Package: ethtool
+Version: 7.2-4
+Depends: libc
+License: GPL-2.0
+Section: net
+Description: display or change Ethernet device settings (ioctl interface)
+Architecture: mips_siflower
+Installed-Size: 732476
+Filename: ethtool_7.2-4_mips_siflower.ipk
+Size: 225780
+SHA256sum: 5eb52f4c14f5529ae3d3ce8f5466074ba900e5ee7688035ec48c50a061a7de68
+
+Package: i2c-tools
+Version: 4.4-1
+Depends: libc
+License: GPL-2.0
+Section: utils
+Architecture: mips_siflower
+Installed-Size: 1598824
+Description: i2c-tools 4.4 for GL-SFT1200 firmware 4.8.3
+Filename: i2c-tools_4.4-1_mips_siflower.ipk
+Size: 721216
+SHA256sum: 88b06f6efdd2c856cb6fa83fff63934abc793edb72f010b69e25404850bc347f
+
+Package: i2c-tools
+Version: 4.4-2
+Depends: libc
+License: GPL-2.0
+Section: utils
+Description: Static i2c-tools for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1704860
+Filename: i2c-tools_4.4-2_mips_siflower.ipk
+Size: 738323
+SHA256sum: bb0ee3435fb4df844462a8cde8ad5f08ad3a4ffebe6e3d6cf117824c9183e48e
+
+Package: i2c-tools
+Version: 4.4-3
+Depends: libc
+License: GPL-2.0
+Section: utils
+Description: Static i2c-tools for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1704860
+Filename: i2c-tools_4.4-3_mips_siflower.ipk
+Size: 739345
+SHA256sum: fb111931b44857a99d374380b09256d29156ca545e1b2d81b19b912e05b9e12e
+
+Package: i2c-tools
+Version: 4.4-4
+Depends: libc
+License: GPL-2.0
+Section: utils
+Description: I2C tools for Linux
+Architecture: mips_siflower
+Installed-Size: 1704860
+Filename: i2c-tools_4.4-4_mips_siflower.ipk
+Size: 739334
+SHA256sum: 5efe8fc53095681befeaf422b70b5143d9761a677bfe89d98ac68ee4c2fc1ad0
+
+Package: jansson
+Version: 2.15.1-1
+Depends: libc
+License: MIT
+Section: libs
+Description: C library for working with JSON data
+Architecture: mips_siflower
+Installed-Size: 116000
+Filename: jansson_2.15.1-1_mips_siflower.ipk
+Size: 57965
+SHA256sum: db26b33969741be37a112cf6e57b888997741c755ce86d00c85d89794e51961b
+
+Package: libcurl
+Version: 8.23.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: libs
+Description: Shared libcurl with static mbedTLS for the GL-SFT1200. Replaces stock OpenSSL-linked libcurl.
+Architecture: mips_siflower
+Installed-Size: 1957628
+Filename: libcurl_8.23.0-1_mips_siflower.ipk
+Size: 819491
+SHA256sum: 6d6bae5dbd3d22c99d94db4bfbe7c535e061d334a944415a9aaa85db907835de
+
+Package: libcurl
+Version: 8.23.0-2
+Depends: libc, ca-bundle
+License: MIT
+Section: libs
+Description: client-side URL transfer library (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1957628
+Filename: libcurl_8.23.0-2_mips_siflower.ipk
+Size: 819466
+SHA256sum: 3a92e4ed7e44823eacc17e7421f3a6c2077c194085eca792fe868c714aac52f3
+
+Package: libcurl
+Version: 8.23.0-3
+Depends: libc, ca-bundle
+License: MIT
+Section: libs
+Description: client-side URL transfer library (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1981784
+Filename: libcurl_8.23.0-3_mips_siflower.ipk
+Size: 829344
+SHA256sum: 40b7ac42812289aff0db3da1abac7cfe2134f4bc6d13e116718971b2680711b4
+
+Package: libcurl
+Version: 8.23.0-4
+Depends: libc, ca-bundle
+License: MIT
+Section: libs
+Description: client-side URL transfer library (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1711372
+Filename: libcurl_8.23.0-4_mips_siflower.ipk
+Size: 715126
+SHA256sum: 20b040f77d11225c30a6c69678b861b28b427cd49a6d0f0aeb7d97a7e0032a1d
+
+Package: libcurl
+Version: 8.24.0-1
+Depends: libc, ca-bundle
+License: MIT
+Section: libs
+Description: client-side URL transfer library (mbedTLS)
+Architecture: mips_siflower
+Installed-Size: 1723612
+Filename: libcurl_8.24.0-1_mips_siflower.ipk
+Size: 719002
+SHA256sum: e64d4a24d5cf20f1cd85861df719eee80414b135c9bafb003fbbb31703feed9e
+
+Package: libopenssl-conf
+Version: 1.1.1w-1
+Depends: libc, libopenssl
+License: OpenSSL
+Section: libs
+Description: /etc/ssl/openssl.cnf config file
+Architecture: mips_siflower
+Installed-Size: 13952
+Filename: libopenssl-conf_1.1.1w-1_mips_siflower.ipk
+Size: 5383
+SHA256sum: 7c3d63d7ec6494359d54ca4982c6e5eefd2d5a073b1988d19f6899255a5d0e9f
+
+Package: libopenssl
+Version: 1.1.1w-2
+Depends: libc
+License: OpenSSL
+Section: libs
+Description: Shared OpenSSL 1.1.1w for the GL-SFT1200 (ABI drop-in for 1.1.1i). Freexian ELTS backports: CVE-2024-2511, CVE-2024-4741, CVE-2024-5535, CVE-2026-45447.
+Architecture: mips_siflower
+Installed-Size: 3338044
+Filename: libopenssl_1.1.1w-2_mips_siflower.ipk
+Size: 1177154
+SHA256sum: b15013c7862a13041d96992c54c1fd14fe00503dd8bbddae800f59c6a6cfda62
+
+Package: libopenssl
+Version: 1.1.1w-3
+Depends: libc
+License: OpenSSL
+Section: libs
+Description: Shared OpenSSL 1.1.1w for the GL-SFT1200 (ABI drop-in for 1.1.1i). Freexian ELTS 1.1.1w-0+deb11u8 code backports.
+Architecture: mips_siflower
+Installed-Size: 3339888
+Filename: libopenssl_1.1.1w-3_mips_siflower.ipk
+Size: 1177372
+SHA256sum: 4de7c5f6e86bc9eea21459867a9c73081f9568ea5439f0b5365d0ed56bada7f9
+
+Package: libopenssl
+Version: 1.1.1w-4
+Depends: libc
+License: OpenSSL
+Section: libs
+Description: OpenSSL 1.1.1w shared libraries (ABI-compatible with 1.1.1i, Freexian ELTS 1.1.1w-0+deb11u8)
+Architecture: mips_siflower
+Installed-Size: 3339888
+Filename: libopenssl_1.1.1w-4_mips_siflower.ipk
+Size: 1177359
+SHA256sum: f394b81fa71fe3de40c9f3c81597b0c3901d6ef64adc64f3958b5a63c10f2d59
+
+Package: libopenssl
+Version: 1.1.1w-5
+Depends: libc
+License: OpenSSL
+Section: libs
+Description: Open source SSL toolkit (libraries)
+Architecture: mips_siflower
+Installed-Size: 3306796
+Filename: libopenssl_1.1.1w-5_mips_siflower.ipk
+Size: 1174198
+SHA256sum: 581b690bb112421f25fb2053db7aad6c8fd10cd0c573cbbfd3789757d055e142
+
+Package: libopenssl
+Version: 1.1.1w-6
+Depends: libc
+License: OpenSSL
+Section: libs
+Description: Open source SSL toolkit (libraries)
+Architecture: mips_siflower
+Installed-Size: 3307956
+Filename: libopenssl_1.1.1w-6_mips_siflower.ipk
+Size: 1173960
+SHA256sum: 12da608b9b421bfa8dc2e782bc498b6869d6fcc566ce6df6372a4c0dd147e1d5
+
+Package: libsqlite3
+Version: 3540100-1
+Depends: libc
+License: Public-Domain
+Section: libs
+Description: SQLite (v3.x) database engine
+Architecture: mips_siflower
+Installed-Size: 1672436
+Filename: libsqlite3_3540100-1_mips_siflower.ipk
+Size: 765731
+SHA256sum: 06f5567e6ab6f89c3f2b1f0f71dac70db9e0bd48aa1ba1b5613fa005cc7163f7
+
+Package: libsqlite3
+Version: 3550000-1
+Depends: libc
+License: Public-Domain
+Section: libs
+Description: SQLite (v3.x) database engine
+Architecture: mips_siflower
+Installed-Size: 1709992
+Filename: libsqlite3_3550000-1_mips_siflower.ipk
+Size: 782091
+SHA256sum: 21ee80b2690ecfb4a52f9528bbe3efa15c556d4d996b462e75394a0c6c7eb1da
+
+Package: libusb-1.0
+Version: 1.0.30-1
+Depends: libc
+License: LGPL-2.1-or-later
+Section: libs
+Description: Library for USB device access
+Architecture: mips_siflower
+Installed-Size: 120312
+Filename: libusb-1.0_1.0.30-1_mips_siflower.ipk
+Size: 47379
+SHA256sum: 9587c990ba83aed4e6f36b8a617a4d46273bfefbbd1aad953638e0c15ac9e668
+
+Package: libustream-openssl
+Version: 20221208-1
+Depends: libc, libubox, libopenssl
+License: ISC
+Section: libs
+Description: ustream SSL Library (openssl)
+Architecture: mips_siflower
+Installed-Size: 12892
+Filename: libustream-openssl_20221208-1_mips_siflower.ipk
+Size: 5373
+SHA256sum: c4c9f497bdb441aa5f9520689e3d27173bd85b49432726b55aa107aea8c14366
+
+Package: openssl-util
+Version: 1.1.1w-1
+Depends: libc, libopenssl, libopenssl-conf
+License: OpenSSL
+Section: utils
+Description: Open source SSL toolkit (utility)
+Architecture: mips_siflower
+Installed-Size: 649664
+Filename: openssl-util_1.1.1w-1_mips_siflower.ipk
+Size: 241288
+SHA256sum: 50c7d46cce0dd68457905a880960c71813bbceaebe04e2728b7020f88f252ffa
+
+Package: openssl-util
+Version: 1.1.1w-2
+Depends: libc, libopenssl, libopenssl-conf
+License: OpenSSL
+Section: utils
+Description: Open source SSL toolkit (utility)
+Architecture: mips_siflower
+Installed-Size: 649680
+Filename: openssl-util_1.1.1w-2_mips_siflower.ipk
+Size: 241060
+SHA256sum: fbe8f1d955766a1918d490c76b258d47eaea35dd4d62ec1609cb491b44f14e18
+
+Package: openssl-util
+Version: 1.1.1w-3
+Depends: libc, libopenssl, libopenssl-conf
+License: OpenSSL
+Section: utils
+Description: Open source SSL toolkit (utility)
+Architecture: mips_siflower
+Installed-Size: 639988
+Filename: openssl-util_1.1.1w-3_mips_siflower.ipk
+Size: 238393
+SHA256sum: a32031f12bc63e5c0de2ee783818c150e15ef16ddaa8752ad1944eec1cfd34f5
+
+Package: openvpn-openssl
+Version: 2.7.10-1
+Depends: libc, kmod-tun, libopenssl
+Provides: openvpn, openvpn-crypto
+License: GPL-2.0
+Section: net
+Description: Open source VPN solution using OpenSSL
+Architecture: mips_siflower
+Installed-Size: 978077
+Filename: openvpn-openssl_2.7.10-1_mips_siflower.ipk
+Size: 374185
+SHA256sum: d4618f07e337aad456046389d8d29f6a892a7b4bea599874c272c620b6f3f2b6
+
+Package: openvpn-openssl
+Version: 2.7.9-1
+Depends: libc, kmod-tun, libopenssl
+Provides: openvpn, openvpn-crypto
+License: GPL-2.0
+Section: net
+Description: Open source VPN solution using OpenSSL
+Architecture: mips_siflower
+Installed-Size: 973261
+Filename: openvpn-openssl_2.7.9-1_mips_siflower.ipk
+Size: 372746
+SHA256sum: c51fb416c5f21d73db69ea6528979d2d9d490f7079ff41fd2e29bb2f3c6e8926
+
+Package: snmpd
+Version: 5.9.5.2-1
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: Static net-snmp agent for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1137374
+Filename: snmpd_5.9.5.2-1_mips_siflower.ipk
+Size: 424732
+SHA256sum: c505747b914eaad575706bf3b5cec8932d14056a16f4cdf7775c4972734eb2c5
+
+Package: snmpd
+Version: 5.9.5.2-2
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: Static net-snmp agent for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1137342
+Filename: snmpd_5.9.5.2-2_mips_siflower.ipk
+Size: 424959
+SHA256sum: 7b26359e4f53b30af5eec2f2fb51aa6396f5491cbf230f187eac260d328abcd3
+
+Package: snmpd
+Version: 5.9.5.2-3
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: Static net-snmp agent for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1137344
+Filename: snmpd_5.9.5.2-3_mips_siflower.ipk
+Size: 424970
+SHA256sum: 383fdb2e76d6a5103fcf632150d6f46d67fa6345988e02b60495c3c65258d0b8
+
+Package: snmpd
+Version: 5.9.5.2-4
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: Static net-snmp agent for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 1137344
+Filename: snmpd_5.9.5.2-4_mips_siflower.ipk
+Size: 426140
+SHA256sum: d766ada9dcb4efb1cb0d9aabad600b0dea3ac7c47dffaceeb84d991ba67cb4c3
+
+Package: snmpd
+Version: 5.9.5.2-5
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: SNMP agent
+Architecture: mips_siflower
+Installed-Size: 1137344
+Filename: snmpd_5.9.5.2-5_mips_siflower.ipk
+Size: 426112
+SHA256sum: d38689c8d7c4f1b0c9ce7d10f1631685c222132b3d5f4f70c4e3c4427052b30e
+
+Package: snmpd
+Version: 5.9.5.2-6
+Depends: libc
+License: BSD-3-Clause
+Section: net
+Description: SNMP agent
+Architecture: mips_siflower
+Installed-Size: 1137785
+Filename: snmpd_5.9.5.2-6_mips_siflower.ipk
+Size: 426349
+SHA256sum: 83125f9a043be2567fb0faa64911c1bed4d4b02369a42a7d558b075fe41408fc
+
+Package: softflowd
+Version: 1.1.1-1
+Depends: libc
+License: BSD-2-Clause
+Section: net
+Description: Static softflowd for the GL-SFT1200. libpcap is linked in, so the system libpcap stays.
+Architecture: mips_siflower
+Installed-Size: 543481
+Filename: softflowd_1.1.1-1_mips_siflower.ipk
+Size: 221252
+SHA256sum: d5a4a7cfd8c2c552119044683abc8d55ef4c057bd512f17c79b1790ab2b4cb42
+
+Package: softflowd
+Version: 1.1.1-2
+Depends: libc
+License: BSD-2-Clause
+Section: net
+Description: Static softflowd for the GL-SFT1200. libpcap is linked in, so the system libpcap stays.
+Architecture: mips_siflower
+Installed-Size: 543481
+Filename: softflowd_1.1.1-2_mips_siflower.ipk
+Size: 221969
+SHA256sum: 521a1f83de718ad5611971501111f5a083d971c5680e3bfc7c9d3110635b4e91
+
+Package: softflowd
+Version: 1.1.1-3
+Depends: libc
+License: BSD-2-Clause
+Section: net
+Description: flow-based network traffic analyzer (libpcap built in)
+Architecture: mips_siflower
+Installed-Size: 543481
+Filename: softflowd_1.1.1-3_mips_siflower.ipk
+Size: 221957
+SHA256sum: a87ba8fe053e0c6ac991a438dee0ffe94d494272814f306c42b2fff50a49e1b8
+
+Package: softflowd
+Version: 2.0.0-1
+Depends: libc
+License: BSD-2-Clause
+Section: net
+Description: flow-based network traffic analyzer (libpcap built in)
+Architecture: mips_siflower
+Installed-Size: 575917
+Filename: softflowd_2.0.0-1_mips_siflower.ipk
+Size: 233278
+SHA256sum: 5f2dbb19088ce3ef658db1df8705ddc0b2e6eda500375f6eb35453fb56dc7667
+
+Package: sudo
+Version: 1.9.17p2-1
+Depends: libc
+License: ISC
+Section: admin
+Architecture: mips_siflower
+Installed-Size: 2075941
+Description: static sudo 1.9.17p2 for GL-SFT1200 firmware 4.8.3
+Filename: sudo_1.9.17p2-1_mips_siflower.ipk
+Size: 828334
+SHA256sum: fb9d4def6f06e41f04a66ceebe03c853d0eb6bbcf7ecac42839c8ef5786825e3
+
+Package: sudo
+Version: 1.9.17p2-2
+Depends: libc
+License: ISC
+Section: admin
+Description: Static sudo with built-in sudoers for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 2189069
+Filename: sudo_1.9.17p2-2_mips_siflower.ipk
+Size: 844706
+SHA256sum: 1c0439a7cac6efb8b1597d31937a5436a780671e4f68ce767d4755087a8cf29f
+
+Package: sudo
+Version: 1.9.17p2-3
+Depends: libc
+License: ISC
+Section: admin
+Description: Static sudo with built-in sudoers for the GL-SFT1200
+Architecture: mips_siflower
+Installed-Size: 2189069
+Filename: sudo_1.9.17p2-3_mips_siflower.ipk
+Size: 846808
+SHA256sum: 3dfd3ac149633b1616e3407ee90e435264a04a27a1ee04843540fed6e66e5436
+
+Package: sudo
+Version: 1.9.17p2-4
+Depends: libc
+License: ISC
+Section: admin
+Description: execute a command as another user, with sudoers compiled in
+Architecture: mips_siflower
+Installed-Size: 2189069
+Filename: sudo_1.9.17p2-4_mips_siflower.ipk
+Size: 846813
+SHA256sum: 694fd12f103b4ab130dad5d1ad3d6a388e26f99b97a5c083ce6fc9cea2960553
+
+Package: tailscale
+Version: 1.104.5-1
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16845071
+Filename: tailscale_1.104.5-1_mips_siflower.ipk
+Size: 5656206
+SHA256sum: b55ee2c58efc2ac768758ebda490c4d1b71f8b3335068700393d3f55fae350b2
+
+Package: tailscale
+Version: 1.104.5-2
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16845071
+Filename: tailscale_1.104.5-2_mips_siflower.ipk
+Size: 5657062
+SHA256sum: f91e5c437e45c1c985210e22f504c0834db0d7a4ab97166a17fceb07d96bfb0f
+
+Package: tailscale
+Version: 1.104.7-1
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16845071
+Filename: tailscale_1.104.7-1_mips_siflower.ipk
+Size: 5659248
+SHA256sum: 68639262534d38e7f86b9d5d93c024a0f108a2ae941d9f99614dabe2ae966904
+
+Package: tailscale
+Version: 1.106.4-1
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.4-1_mips_siflower.ipk
+Size: 5692181
+SHA256sum: bc93cc1542aa69824b279d84b400ae9f8d85b0da5d5ff496b786884377140cfc
+
+Package: tailscale
+Version: 1.106.6-1
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-1_mips_siflower.ipk
+Size: 5696803
+SHA256sum: 1bff544543cb180d10b34b620a9a47216ceca76effd1d88778aa17a06aed3a68
+
+Package: tailscale
+Version: 1.106.6-2
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-2_mips_siflower.ipk
+Size: 5696763
+SHA256sum: 1fa05d245d6efe0bbf3b2b33c5148be9ebf24e40f76c8bb04c7f81b8e5395241
+
+Package: tailscale
+Version: 1.106.6-3
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-3_mips_siflower.ipk
+Size: 5696641
+SHA256sum: ce0d764b26f1b71690965d971503eead36398656e699687bbe7e92cac1361458
+
+Package: tailscale
+Version: 1.106.6-4
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-4_mips_siflower.ipk
+Size: 5696749
+SHA256sum: ffe61b315e9c43df92c1d2dcb76995ccf9cf691c77becd29fe63bf22af098873
+
+Package: tailscale
+Version: 1.106.6-5
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-5_mips_siflower.ipk
+Size: 5696671
+SHA256sum: 7d15513fcabd3356076f34c0daf987dc80aa9cf300b8873978e7552c7a0cc8ca
+
+Package: tailscale
+Version: 1.106.6-6
+Depends: libc, ca-bundle, kmod-tun
+License: BSD-3-Clause
+Section: net
+Description: Tailscale client and subnet router
+Architecture: mips_siflower
+Installed-Size: 16910607
+Filename: tailscale_1.106.6-6_mips_siflower.ipk
+Size: 5696797
+SHA256sum: d803b4c6554ad51dc45a4b67f145a4ed1c8d669bdc00bb408300ade9b60550b7
+
+Package: unzip
+Version: 6.032-1
+Depends: libc
+License: BSD-4-Clause
+Section: utils
+Description: De-archiver for .zip files, with Debian's security patches
+Architecture: mips_siflower
+Installed-Size: 1216354
+Filename: unzip_6.032-1_mips_siflower.ipk
+Size: 529936
+SHA256sum: d438ff23360d7bf6d741def63d1520a4718617b0fe8d52039fd04f788b863fc4
+
+Package: wireguard-tools
+Version: 1.0.20260223-1
+Depends: libc, kmod-wireguard
+License: GPL-2.0
+Section: net
+Description: Static wg for the GL-SFT1200. The kernel module stays the stock one.
+Architecture: mips_siflower
+Installed-Size: 416460
+Filename: wireguard-tools_1.0.20260223-1_mips_siflower.ipk
+Size: 181656
+SHA256sum: adfb53bb5d360e78777d778cc894e0bac091b5c26291c7a3787b913f8fbabcff
+
+Package: wireguard-tools
+Version: 1.0.20260223-2
+Depends: libc, kmod-wireguard
+License: GPL-2.0
+Section: net
+Description: Static wg for the GL-SFT1200. The kernel module stays the stock one.
+Architecture: mips_siflower
+Installed-Size: 416460
+Filename: wireguard-tools_1.0.20260223-2_mips_siflower.ipk
+Size: 181903
+SHA256sum: 723c36acf2b5fea087f445488811419e7a08e1161b4d790e4a594fe4202cd240
+
+Package: wireguard-tools
+Version: 1.0.20260223-3
+Depends: libc, kmod-wireguard
+License: GPL-2.0
+Section: net
+Description: WireGuard userspace tools
+Architecture: mips_siflower
+Installed-Size: 416460
+Filename: wireguard-tools_1.0.20260223-3_mips_siflower.ipk
+Size: 181868
+SHA256sum: fa3df205aa359a1f2206aad64a8d79578104bb495bfc94c37474fae9847bbb0a
+
+Package: wpad-openssl
+Version: 20190808-1
+Depends: libc, libnl-tiny, hostapd-common, libubus, libuci, libopenssl
+Conflicts: hostapd, hostapd-basic, hostapd-mini, hostapd-openssl, hostapd-wolfssl, wpad, wpad-mesh-openssl, wpad-mesh-wolfssl, wpad-basic, wpad-basic-wolfssl, wpad-mini
+Provides: hostapd, wpa-supplicant
+License: BSD-3-Clause
+Section: net
+Description: IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant (Siflower patches, 19.07 security fixes)
+Architecture: mips_siflower
+Installed-Size: 1902396
+Filename: wpad-openssl_20190808-1_mips_siflower.ipk
+Size: 747906
+SHA256sum: f5a9fdecc6108f10fa527a42541d51db45c14cb1e273e7c9f129dd1a518381a9
+
+Package: zlib
+Version: 1.3.1-1
+Depends: libc
+License: Zlib
+Section: libs
+Description: Shared zlib 1.3.1 for the GL-SFT1200 (ABI drop-in for 1.2.11).
+Architecture: mips_siflower
+Installed-Size: 124352
+Filename: zlib_1.3.1-1_mips_siflower.ipk
+Size: 50705
+SHA256sum: 82e0be845b46c4955663368489a8c2762f980433c6f35bf7df4c016a7008ac2d
+
+Package: zlib
+Version: 1.3.1-2
+Depends: libc
+License: Zlib
+Section: libs
+Description: zlib 1.3.1 shared library, ABI-compatible with 1.2.11
+Architecture: mips_siflower
+Installed-Size: 124352
+Filename: zlib_1.3.1-2_mips_siflower.ipk
+Size: 50697
+SHA256sum: 1fb877f4175052cb3ded66ed184d97ccd27ccf9bdc25b657d35854bc3b4c64d1
+
+Package: zlib
+Version: 1.3.1-3
+Depends: libc
+License: Zlib
+Section: libs
+Description: zlib 1.3.1 shared library, ABI-compatible with 1.2.11
+Architecture: mips_siflower
+Installed-Size: 124352
+Filename: zlib_1.3.1-3_mips_siflower.ipk
+Size: 50761
+SHA256sum: e791b356d743fe7f0748070a209f9a89962b5741022b9136f42f098c53749f09
+
+Package: zlib
+Version: 1.3.1-4
+Depends: libc
+License: Zlib
+Section: libs
+Description: zlib 1.3.1 shared library, ABI-compatible with 1.2.11
+Architecture: mips_siflower
+Installed-Size: 107532
+Filename: zlib_1.3.1-4_mips_siflower.ipk
+Size: 48878
+SHA256sum: 9a9ad757dbffd0e729280c494ced1c83336e59755fcc1111f500ce9a8771a1e8
+
+Package: zlib
+Version: 1.3.2-1
+Depends: libc
+License: Zlib
+Section: libs
+Description: zlib 1.3.1 shared library, ABI-compatible with 1.2.11
+Architecture: mips_siflower
+Installed-Size: 108540
+Filename: zlib_1.3.2-1_mips_siflower.ipk
+Size: 49703
+SHA256sum: d39e6858cff9486fb598c9f8b0c56c40a09a18f90fcddd3d03c722fad38581ff
