@@ -45,3 +45,5 @@ jansson	2.15.1	1	0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2
 libusb	1.0.30	1	fea36f34f9156400209595e300840767ab1a385ede1dc7ee893015aea9c6dbaf	https://github.com/libusb/libusb/releases/download/v{v}/libusb-{v}.tar.bz2
 unzip	6.0-32	1	b84bd393d0ff68740a013b9f82d4538cefaa6f293ae2741c143d0feff2a136f4	https://deb.debian.org/debian/pool/main/u/unzip/unzip_{v}.debian.tar.xz
 unzip-src	6.0	-	036d96991646d0449ed0aa952e4fbe21b476ce994abc276e49d30e686708bd37	https://deb.debian.org/debian/pool/main/u/unzip/unzip_{v}.orig.tar.gz
+busybox	1.38.0	1	34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2	https://busybox.net/downloads/busybox-{v}.tar.bz2
+busybox-config	7685ee42dcb3bd7e2da5674ce544f28b6f835b1c	-	f65b3099d536bdcd1687c1a0a6d4798af3b2aa581fee8bda4f900c9058e57d9d	https://raw.githubusercontent.com/openwrt/openwrt/{v}/package/utils/busybox/Config-defaults.in
